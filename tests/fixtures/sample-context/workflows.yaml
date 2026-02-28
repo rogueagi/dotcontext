@@ -1,0 +1,11 @@
+workflows:
+  - name: "Add API route"
+    steps:
+      - "Create route handler"
+      - "Define Zod schema"
+      - "Write tests"
+
+commands:
+  dev: "npm run dev"
+  test: "npm test"
+  lint: "npm run lint"

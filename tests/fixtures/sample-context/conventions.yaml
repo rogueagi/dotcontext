@@ -1,0 +1,18 @@
+code_style:
+  - rule: "Use early returns to avoid deep nesting"
+  - rule: "Prefer named exports over default exports"
+  - rule: "Use type imports for type-only imports"
+
+naming:
+  files: "kebab-case"
+  components: "PascalCase"
+  functions: "camelCase"
+
+patterns:
+  error_handling: "Use custom error classes that extend AppError."
+
+forbidden:
+  - pattern: "console.log"
+    use_instead: "logger from src/lib/logger.ts"
+  - pattern: "any type"
+    use_instead: "unknown with type guards"

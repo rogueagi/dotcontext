@@ -1,0 +1,6 @@
+terms:
+  - term: "Organization"
+    definition: "A tenant in our multi-tenant system"
+    aliases: ["org", "tenant"]
+  - term: "Member"
+    definition: "A user belonging to an organization"

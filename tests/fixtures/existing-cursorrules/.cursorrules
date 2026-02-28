@@ -1,0 +1,27 @@
+# TestProject
+
+A testing project.
+
+## Tech Stack
+- Language: TypeScript
+- Framework: React
+- Database: PostgreSQL
+
+## Rules
+- Use early returns
+- Prefer named exports
+- Never use console.log in production
+
+## Naming
+- files: kebab-case
+- components: PascalCase
+
+## Forbidden
+- Never use any type — use unknown instead
+- Never use moment.js — use date-fns instead
+
+## Architecture
+This is a monolith with clear module boundaries.
+
+## Warnings
+- ⚠️ Don't run prisma migrate dev in CI

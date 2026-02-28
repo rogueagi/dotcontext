@@ -1,0 +1,40 @@
+name: New Generator
+description: Propose a new AI tool generator
+title: "[Generator]: "
+labels: ["generator"]
+body:
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool Name
+      description: The name of the AI tool this generator would target.
+      placeholder: "e.g., Cody, Continue, TabNine"
+    validations:
+      required: true
+
+  - type: input
+    id: tool-url
+    attributes:
+      label: Tool URL
+      description: Link to the tool's website or documentation.
+      placeholder: "https://example.com"
+    validations:
+      required: true
+
+  - type: input
+    id: output-format
+    attributes:
+      label: Output File Format
+      description: What file does this tool read for context/rules?
+      placeholder: "e.g., .toolrules, tool.config.json"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the tool and how it consumes context/rules. Include links to relevant docs if available.
+      placeholder: Describe the tool and its configuration format...
+    validations:
+      required: true

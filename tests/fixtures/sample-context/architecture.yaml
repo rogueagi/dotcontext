@@ -1,0 +1,13 @@
+overview: "A multi-tenant SaaS platform with row-level security."
+
+decisions:
+  - id: "ADR-001"
+    title: "Use App Router"
+    date: "2024-03-15"
+    status: "accepted"
+    decision: "All new routes use App Router."
+    consequences: "No getServerSideProps available."
+
+boundaries:
+  - name: "Auth boundary"
+    description: "All auth logic in src/lib/auth.ts"

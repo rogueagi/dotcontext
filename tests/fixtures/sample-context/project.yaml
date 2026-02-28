@@ -1,0 +1,25 @@
+name: "TestApp"
+description: "A test application for dotcontext"
+version: "1.0.0"
+
+stack:
+  language: "TypeScript"
+  runtime: "Node.js 20"
+  framework: "Next.js 15"
+  database: "PostgreSQL via Prisma"
+  styling: "Tailwind CSS"
+  testing: "Vitest"
+  deployment: "Vercel"
+  package_manager: "npm"
+
+structure:
+  source: "src/"
+  tests: "tests/"
+  components: "src/components/"
+  api: "src/app/api/"
+
+key_files:
+  - path: "prisma/schema.prisma"
+    purpose: "Database schema"
+  - path: "src/middleware.ts"
+    purpose: "Auth middleware"

@@ -1,0 +1,6 @@
+learnings:
+  - id: "L-001"
+    title: "Prisma migrate dev breaks in CI"
+    date: "2024-07-15"
+    description: "Always use prisma migrate deploy in CI."
+    tags: ["prisma", "ci"]
